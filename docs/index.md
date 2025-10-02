@@ -27,7 +27,7 @@ HydrateIQ ("the App") helps you track daily water intake with optional reminders
 - HydrateIQ is not directed to children under 13. Parents/guardians can delete data by uninstalling the App.
 
 ## Security
-- Data is stored locally on your device. Keep iOS up to date and use a device passcode for protection.
+- Data is stored locally on your device. Keep up to date and use a device passcode for protection.
 
 ## International Use
 - We do not transfer or store data on servers; nothing leaves your device.
