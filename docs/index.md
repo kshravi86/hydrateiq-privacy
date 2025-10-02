@@ -36,4 +36,4 @@ HydrateIQ ("the App") helps you track daily water intake with optional reminders
 - We may update this policy as the App evolves. The latest version will be available at this URL.
 
 ## Contact
-- Email: venki18+privacy@gmail.com (replace with your preferred email)
+- Email: kshravi86@gmail.com (replace with your preferred email)
